@@ -1,6 +1,7 @@
 {
   "name": "Amar Hishab",
   "short_name": "Amar Hishab",
+  "description": "Personal and shop accounting app with Firebase sync.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -19,3 +20,4 @@
     }
   ]
 }
+
